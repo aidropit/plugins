@@ -10,7 +10,7 @@
       "name": "aidropit",
       "source": "./plugins/aidropit",
       "description": "Connect Claude Code to aidrop.it (remote MCP, OAuth): push the repository, build it, get a public address, attach a database — all from the conversation.",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "author": {
         "name": "AIDROP Technologies",
         "url": "https://aidrop.it"
